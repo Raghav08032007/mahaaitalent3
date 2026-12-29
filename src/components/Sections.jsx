@@ -250,7 +250,7 @@ export function ArticleCards({ articles }) {
   )
 }
 
-export function PageCta({ title, text, button, to = 'contact' }) {
+export function PageCta({ title, text, button, to = 'partner' }) {
   return (
     <section className="page-cta">
       <div className="wrap">

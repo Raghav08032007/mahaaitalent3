@@ -9,7 +9,6 @@ import About from './pages/About.jsx'
 import Services from './pages/Services.jsx'
 import Insights from './pages/Insights.jsx'
 import Article from './pages/Article.jsx'
-import Contact from './pages/Contact.jsx'
 import Partner from './pages/Partner.jsx'
 import Industries from './pages/Industries.jsx'
 import Privacy from './pages/Privacy.jsx'
@@ -22,7 +21,6 @@ const PAGES = {
   about: { title: 'About', el: <About /> },
   services: { title: 'Services', el: <Services /> },
   insights: { title: 'Insights', el: <Insights /> },
-  contact: { title: 'Contact Us', el: <Contact /> },
   partner: { title: 'Partner With Us', el: <Partner /> },
   industries: { title: 'Industries', el: <Industries /> },
   privacy: { title: 'Privacy', el: <Privacy /> },

@@ -12,7 +12,6 @@ export const NAV = [
   { label: 'About', to: 'about' },
   { label: 'Services', to: 'services' },
   { label: 'Insights', to: 'insights' },
-  { label: 'Contact', to: 'contact' },
 ]
 
 export const HERO = {
@@ -91,7 +90,7 @@ export const FOOTER = {
     { label: 'Home', to: 'home' }, { label: 'About Us', to: 'about' },
     { label: 'Services', to: 'services' }, { label: 'Partnerships', to: 'partner' },
     { label: 'Industries', to: 'industries' }, { label: 'Insights', to: 'insights' },
-    { label: 'Contact Us', to: 'contact' }, { label: 'Privacy', to: 'privacy' },
+    { label: 'Privacy', to: 'privacy' },
   ],
   locations: 'Singapore and India',
 }
@@ -180,16 +179,7 @@ export const SERVICES_PAGE = {
   cta: { title: ['Let’s Discuss Your', 'Talent Requirements'], text: 'Partner with Maha AI Talent for reliable, expert and flexible recruitment support.', button: 'Enquire Now' },
 }
 
-/* Contact page */
-
 export const REQUIREMENTS = [...SERVICES_PAGE.offerings.map((o) => o.title), 'Something else']
-export const COUNTRIES = ['Singapore', 'India', 'United Kingdom', 'United States', 'Other']
-
-export const CONTACT_PAGE = {
-  title: ['Contact Us'],
-  text: 'Let’s Discuss Your Recruitment Requirements',
-  intro: 'Whether you need specialist candidate sourcing, executive search support or talent market intelligence, let’s explore how Maha AI Talent can support your recruitment delivery.',
-}
 
 /* Partner With Us page: short, for collecting leads */
 
